@@ -1,0 +1,305 @@
+Date,Description,Category,Type,Amount
+2025-01-01,Monthly family allowance,Allowance,Income,15000
+2025-01-02,Hostel accommodation,Rent,Expense,4700
+2025-01-03,College bus pass,Travel,Expense,1100
+2025-01-04,Hostel mess,Food,Expense,3450
+2025-01-06,Jio mobile recharge,Utilities,Expense,349
+2025-01-08,Campus stationery,Education,Expense,550
+2025-01-11,Canteen lunch,Food,Expense,280
+2025-01-13,KSRTC weekend trip,Travel,Expense,640
+2025-01-17,UPI Swiggy,Food,Expense,180
+2025-01-19,Campus bookshop,Education,Expense,570
+2025-01-23,Movie tickets,Entertainment,Expense,420
+2025-01-26,Laundry,Other,Expense,240
+2025-02-01,Monthly family allowance,Allowance,Income,15000
+2025-02-02,Hostel accommodation,Rent,Expense,4700
+2025-02-03,College bus pass,Travel,Expense,1100
+2025-02-04,Hostel mess,Food,Expense,3450
+2025-02-05,Python tutoring,Part-time,Income,5100
+2025-02-06,Jio mobile recharge,Utilities,Expense,349
+2025-02-08,Campus stationery,Education,Expense,240
+2025-02-11,Canteen lunch,Food,Expense,390
+2025-02-13,KSRTC weekend trip,Travel,Expense,350
+2025-02-17,UPI Swiggy,Food,Expense,310
+2025-02-19,Campus bookshop,Education,Expense,630
+2025-02-23,Movie tickets,Entertainment,Expense,160
+2025-02-26,Laundry,Other,Expense,150
+2025-03-01,Monthly family allowance,Allowance,Income,15000
+2025-03-02,Hostel accommodation,Rent,Expense,4700
+2025-03-03,College bus pass,Travel,Expense,1100
+2025-03-04,Hostel mess,Food,Expense,3450
+2025-03-05,Python tutoring,Part-time,Income,5200
+2025-03-06,Jio mobile recharge,Utilities,Expense,349
+2025-03-08,Campus stationery,Education,Expense,350
+2025-03-11,Canteen lunch,Food,Expense,220
+2025-03-13,KSRTC weekend trip,Travel,Expense,520
+2025-03-17,UPI Swiggy,Food,Expense,380
+2025-03-19,Campus bookshop,Education,Expense,780
+2025-03-23,Movie tickets,Entertainment,Expense,150
+2025-03-26,Laundry,Other,Expense,260
+2025-04-01,Monthly family allowance,Allowance,Income,15000
+2025-04-02,Hostel accommodation,Rent,Expense,4700
+2025-04-03,College bus pass,Travel,Expense,1100
+2025-04-04,Hostel mess,Food,Expense,3450
+2025-04-06,Jio mobile recharge,Utilities,Expense,349
+2025-04-07,Semester examination fees,Education,Expense,2400
+2025-04-08,Campus stationery,Education,Expense,290
+2025-04-11,Canteen lunch,Food,Expense,240
+2025-04-13,KSRTC weekend trip,Travel,Expense,550
+2025-04-17,UPI Swiggy,Food,Expense,470
+2025-04-19,Campus bookshop,Education,Expense,560
+2025-04-23,Movie tickets,Entertainment,Expense,290
+2025-04-26,Laundry,Other,Expense,290
+2025-05-01,Monthly family allowance,Allowance,Income,15000
+2025-05-02,Hostel accommodation,Rent,Expense,4700
+2025-05-03,College bus pass,Travel,Expense,1100
+2025-05-04,Hostel mess,Food,Expense,3450
+2025-05-06,Jio mobile recharge,Utilities,Expense,349
+2025-05-08,Campus stationery,Education,Expense,260
+2025-05-11,Canteen lunch,Food,Expense,490
+2025-05-13,KSRTC weekend trip,Travel,Expense,720
+2025-05-17,UPI Swiggy,Food,Expense,280
+2025-05-19,Campus bookshop,Education,Expense,450
+2025-05-23,Movie tickets,Entertainment,Expense,380
+2025-05-26,Laundry,Other,Expense,200
+2025-06-01,Monthly family allowance,Allowance,Income,15000
+2025-06-02,Hostel accommodation,Rent,Expense,4700
+2025-06-03,College bus pass,Travel,Expense,1100
+2025-06-04,Hostel mess,Food,Expense,3450
+2025-06-05,Python tutoring,Part-time,Income,3500
+2025-06-06,Jio mobile recharge,Utilities,Expense,349
+2025-06-08,Campus stationery,Education,Expense,380
+2025-06-11,Canteen lunch,Food,Expense,190
+2025-06-13,KSRTC weekend trip,Travel,Expense,530
+2025-06-17,UPI Swiggy,Food,Expense,340
+2025-06-19,Campus bookshop,Education,Expense,640
+2025-06-23,Movie tickets,Entertainment,Expense,210
+2025-06-26,Laundry,Other,Expense,290
+2025-07-01,Monthly family allowance,Allowance,Income,15000
+2025-07-02,Hostel accommodation,Rent,Expense,4700
+2025-07-03,College bus pass,Travel,Expense,1100
+2025-07-04,Hostel mess,Food,Expense,3450
+2025-07-05,Python tutoring,Part-time,Income,4900
+2025-07-06,Jio mobile recharge,Utilities,Expense,349
+2025-07-08,Campus stationery,Education,Expense,570
+2025-07-11,Canteen lunch,Food,Expense,390
+2025-07-13,KSRTC weekend trip,Travel,Expense,510
+2025-07-17,UPI Swiggy,Food,Expense,420
+2025-07-19,Campus bookshop,Education,Expense,230
+2025-07-23,Movie tickets,Entertainment,Expense,240
+2025-07-26,Laundry,Other,Expense,300
+2025-08-01,Monthly family allowance,Allowance,Income,15000
+2025-08-02,Hostel accommodation,Rent,Expense,4700
+2025-08-03,College bus pass,Travel,Expense,1100
+2025-08-04,Hostel mess,Food,Expense,3450
+2025-08-06,Jio mobile recharge,Utilities,Expense,349
+2025-08-08,Campus stationery,Education,Expense,500
+2025-08-11,Canteen lunch,Food,Expense,380
+2025-08-13,KSRTC weekend trip,Travel,Expense,370
+2025-08-17,UPI Swiggy,Food,Expense,160
+2025-08-19,Campus bookshop,Education,Expense,560
+2025-08-23,Movie tickets,Entertainment,Expense,150
+2025-08-26,Laundry,Other,Expense,200
+2025-09-01,Monthly family allowance,Allowance,Income,15000
+2025-09-02,Hostel accommodation,Rent,Expense,4700
+2025-09-03,College bus pass,Travel,Expense,1100
+2025-09-04,Hostel mess,Food,Expense,3450
+2025-09-06,Jio mobile recharge,Utilities,Expense,349
+2025-09-08,Campus stationery,Education,Expense,460
+2025-09-11,Canteen lunch,Food,Expense,460
+2025-09-13,KSRTC weekend trip,Travel,Expense,190
+2025-09-17,UPI Swiggy,Food,Expense,330
+2025-09-19,Campus bookshop,Education,Expense,550
+2025-09-23,Movie tickets,Entertainment,Expense,410
+2025-09-26,Laundry,Other,Expense,230
+2025-10-01,Monthly family allowance,Allowance,Income,15000
+2025-10-02,Hostel accommodation,Rent,Expense,4700
+2025-10-03,College bus pass,Travel,Expense,1100
+2025-10-04,Hostel mess,Food,Expense,3450
+2025-10-05,Python tutoring,Part-time,Income,4000
+2025-10-06,Jio mobile recharge,Utilities,Expense,349
+2025-10-08,Campus stationery,Education,Expense,150
+2025-10-11,Canteen lunch,Food,Expense,360
+2025-10-13,KSRTC weekend trip,Travel,Expense,300
+2025-10-17,UPI Swiggy,Food,Expense,420
+2025-10-19,Campus bookshop,Education,Expense,720
+2025-10-23,Movie tickets,Entertainment,Expense,400
+2025-10-26,Laundry,Other,Expense,220
+2025-11-01,Monthly family allowance,Allowance,Income,15000
+2025-11-02,Hostel accommodation,Rent,Expense,4700
+2025-11-03,College bus pass,Travel,Expense,1100
+2025-11-04,Hostel mess,Food,Expense,3450
+2025-11-06,Jio mobile recharge,Utilities,Expense,349
+2025-11-07,Semester examination fees,Education,Expense,2400
+2025-11-08,Campus stationery,Education,Expense,190
+2025-11-11,Canteen lunch,Food,Expense,160
+2025-11-13,KSRTC weekend trip,Travel,Expense,490
+2025-11-17,UPI Swiggy,Food,Expense,450
+2025-11-19,Campus bookshop,Education,Expense,470
+2025-11-23,Movie tickets,Entertainment,Expense,220
+2025-11-26,Laundry,Other,Expense,190
+2025-12-01,Monthly family allowance,Allowance,Income,15000
+2025-12-02,Hostel accommodation,Rent,Expense,4700
+2025-12-03,College bus pass,Travel,Expense,1100
+2025-12-04,Hostel mess,Food,Expense,3450
+2025-12-05,Python tutoring,Part-time,Income,4600
+2025-12-06,Jio mobile recharge,Utilities,Expense,349
+2025-12-08,Campus stationery,Education,Expense,330
+2025-12-11,Canteen lunch,Food,Expense,240
+2025-12-13,KSRTC weekend trip,Travel,Expense,300
+2025-12-17,UPI Swiggy,Food,Expense,300
+2025-12-19,Campus bookshop,Education,Expense,790
+2025-12-23,Movie tickets,Entertainment,Expense,220
+2025-12-26,Laundry,Other,Expense,190
+2026-01-01,Monthly family allowance,Allowance,Income,15000
+2026-01-02,Hostel accommodation,Rent,Expense,4700
+2026-01-03,College bus pass,Travel,Expense,1100
+2026-01-04,Hostel mess,Food,Expense,3450
+2026-01-06,Jio mobile recharge,Utilities,Expense,349
+2026-01-08,Campus stationery,Education,Expense,370
+2026-01-11,Canteen lunch,Food,Expense,440
+2026-01-13,KSRTC weekend trip,Travel,Expense,300
+2026-01-17,UPI Swiggy,Food,Expense,190
+2026-01-19,Campus bookshop,Education,Expense,610
+2026-01-23,Movie tickets,Entertainment,Expense,270
+2026-01-26,Laundry,Other,Expense,150
+2026-02-01,Monthly family allowance,Allowance,Income,15000
+2026-02-02,Hostel accommodation,Rent,Expense,4700
+2026-02-03,College bus pass,Travel,Expense,1100
+2026-02-04,Hostel mess,Food,Expense,3450
+2026-02-05,Python tutoring,Part-time,Income,4500
+2026-02-06,Jio mobile recharge,Utilities,Expense,349
+2026-02-08,Campus stationery,Education,Expense,140
+2026-02-11,Canteen lunch,Food,Expense,220
+2026-02-13,KSRTC weekend trip,Travel,Expense,400
+2026-02-17,UPI Swiggy,Food,Expense,210
+2026-02-19,Campus bookshop,Education,Expense,310
+2026-02-23,Movie tickets,Entertainment,Expense,360
+2026-02-26,Laundry,Other,Expense,290
+2026-03-01,Monthly family allowance,Allowance,Income,15000
+2026-03-02,Hostel accommodation,Rent,Expense,4700
+2026-03-03,College bus pass,Travel,Expense,1100
+2026-03-04,Hostel mess,Food,Expense,3450
+2026-03-05,Python tutoring,Part-time,Income,5400
+2026-03-06,Jio mobile recharge,Utilities,Expense,349
+2026-03-08,Campus stationery,Education,Expense,510
+2026-03-11,Canteen lunch,Food,Expense,490
+2026-03-13,KSRTC weekend trip,Travel,Expense,450
+2026-03-17,UPI Swiggy,Food,Expense,410
+2026-03-19,Campus bookshop,Education,Expense,370
+2026-03-23,Movie tickets,Entertainment,Expense,220
+2026-03-26,Laundry,Other,Expense,150
+2026-04-01,Monthly family allowance,Allowance,Income,15000
+2026-04-02,Hostel accommodation,Rent,Expense,4700
+2026-04-03,College bus pass,Travel,Expense,1100
+2026-04-04,Hostel mess,Food,Expense,3450
+2026-04-06,Jio mobile recharge,Utilities,Expense,349
+2026-04-07,Semester examination fees,Education,Expense,2400
+2026-04-08,Campus stationery,Education,Expense,240
+2026-04-11,Canteen lunch,Food,Expense,220
+2026-04-13,KSRTC weekend trip,Travel,Expense,300
+2026-04-17,UPI Swiggy,Food,Expense,240
+2026-04-19,Campus bookshop,Education,Expense,330
+2026-04-23,Movie tickets,Entertainment,Expense,140
+2026-04-26,Laundry,Other,Expense,250
+2026-05-01,Monthly family allowance,Allowance,Income,15000
+2026-05-02,Hostel accommodation,Rent,Expense,4700
+2026-05-03,College bus pass,Travel,Expense,1100
+2026-05-04,Hostel mess,Food,Expense,3450
+2026-05-06,Jio mobile recharge,Utilities,Expense,349
+2026-05-08,Campus stationery,Education,Expense,540
+2026-05-11,Canteen lunch,Food,Expense,300
+2026-05-13,KSRTC weekend trip,Travel,Expense,690
+2026-05-17,UPI Swiggy,Food,Expense,170
+2026-05-19,Campus bookshop,Education,Expense,750
+2026-05-23,Movie tickets,Entertainment,Expense,270
+2026-05-26,Laundry,Other,Expense,170
+2026-06-01,Monthly family allowance,Allowance,Income,15000
+2026-06-02,Hostel accommodation,Rent,Expense,4700
+2026-06-03,College bus pass,Travel,Expense,1100
+2026-06-04,Hostel mess,Food,Expense,3450
+2026-06-05,Python tutoring,Part-time,Income,4400
+2026-06-06,Jio mobile recharge,Utilities,Expense,349
+2026-06-08,Campus stationery,Education,Expense,310
+2026-06-11,Canteen lunch,Food,Expense,160
+2026-06-13,KSRTC weekend trip,Travel,Expense,180
+2026-06-17,UPI Swiggy,Food,Expense,430
+2026-06-19,Campus bookshop,Education,Expense,370
+2026-06-23,Movie tickets,Entertainment,Expense,170
+2026-06-26,Laundry,Other,Expense,230
+2026-07-01,Monthly family allowance,Allowance,Income,15000
+2026-07-02,Hostel accommodation,Rent,Expense,4700
+2026-07-03,College bus pass,Travel,Expense,1100
+2026-07-04,Hostel mess,Food,Expense,3450
+2026-07-05,Python tutoring,Part-time,Income,3400
+2026-07-06,Jio mobile recharge,Utilities,Expense,349
+2026-07-08,Campus stationery,Education,Expense,340
+2026-07-11,Canteen lunch,Food,Expense,170
+2026-07-13,KSRTC weekend trip,Travel,Expense,630
+2026-07-17,UPI Swiggy,Food,Expense,480
+2026-07-19,Campus bookshop,Education,Expense,650
+2026-07-23,Movie tickets,Entertainment,Expense,360
+2026-07-26,Laundry,Other,Expense,170
+2026-08-01,Monthly family allowance,Allowance,Income,15000
+2026-08-02,Hostel accommodation,Rent,Expense,4700
+2026-08-03,College bus pass,Travel,Expense,1100
+2026-08-04,Hostel mess,Food,Expense,3450
+2026-08-06,Jio mobile recharge,Utilities,Expense,349
+2026-08-08,Campus stationery,Education,Expense,450
+2026-08-11,Canteen lunch,Food,Expense,170
+2026-08-13,KSRTC weekend trip,Travel,Expense,190
+2026-08-17,UPI Swiggy,Food,Expense,330
+2026-08-19,Campus bookshop,Education,Expense,780
+2026-08-23,Movie tickets,Entertainment,Expense,400
+2026-08-26,Laundry,Other,Expense,240
+2026-09-01,Monthly family allowance,Allowance,Income,15000
+2026-09-02,Hostel accommodation,Rent,Expense,4700
+2026-09-03,College bus pass,Travel,Expense,1100
+2026-09-04,Hostel mess,Food,Expense,3450
+2026-09-06,Jio mobile recharge,Utilities,Expense,349
+2026-09-08,Campus stationery,Education,Expense,320
+2026-09-11,Canteen lunch,Food,Expense,330
+2026-09-13,KSRTC weekend trip,Travel,Expense,460
+2026-09-17,UPI Swiggy,Food,Expense,390
+2026-09-19,Campus bookshop,Education,Expense,590
+2026-09-23,Movie tickets,Entertainment,Expense,290
+2026-09-26,Laundry,Other,Expense,160
+2026-10-01,Monthly family allowance,Allowance,Income,15000
+2026-10-02,Hostel accommodation,Rent,Expense,4700
+2026-10-03,College bus pass,Travel,Expense,1100
+2026-10-04,Hostel mess,Food,Expense,3450
+2026-10-05,Python tutoring,Part-time,Income,4600
+2026-10-06,Jio mobile recharge,Utilities,Expense,349
+2026-10-08,Campus stationery,Education,Expense,480
+2026-10-11,Canteen lunch,Food,Expense,270
+2026-10-13,KSRTC weekend trip,Travel,Expense,660
+2026-10-17,UPI Swiggy,Food,Expense,410
+2026-10-19,Campus bookshop,Education,Expense,240
+2026-10-23,Movie tickets,Entertainment,Expense,170
+2026-10-26,Laundry,Other,Expense,240
+2026-11-01,Monthly family allowance,Allowance,Income,15000
+2026-11-02,Hostel accommodation,Rent,Expense,4700
+2026-11-03,College bus pass,Travel,Expense,1100
+2026-11-04,Hostel mess,Food,Expense,3450
+2026-11-06,Jio mobile recharge,Utilities,Expense,349
+2026-11-07,Semester examination fees,Education,Expense,2400
+2026-11-08,Campus stationery,Education,Expense,280
+2026-11-11,Canteen lunch,Food,Expense,240
+2026-11-13,KSRTC weekend trip,Travel,Expense,340
+2026-11-17,UPI Swiggy,Food,Expense,450
+2026-11-19,Campus bookshop,Education,Expense,810
+2026-11-23,Movie tickets,Entertainment,Expense,160
+2026-11-26,Laundry,Other,Expense,260
+2026-12-01,Monthly family allowance,Allowance,Income,15000
+2026-12-02,Hostel accommodation,Rent,Expense,4700
+2026-12-03,College bus pass,Travel,Expense,1100
+2026-12-04,Hostel mess,Food,Expense,3450
+2026-12-05,Python tutoring,Part-time,Income,4000
+2026-12-06,Jio mobile recharge,Utilities,Expense,349
+2026-12-08,Campus stationery,Education,Expense,300
+2026-12-11,Canteen lunch,Food,Expense,220
+2026-12-13,KSRTC weekend trip,Travel,Expense,200
+2026-12-17,UPI Swiggy,Food,Expense,380
+2026-12-19,Campus bookshop,Education,Expense,740
+2026-12-23,Movie tickets,Entertainment,Expense,200
+2026-12-26,Laundry,Other,Expense,280

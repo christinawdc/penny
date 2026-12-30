@@ -1,0 +1,542 @@
+{
+  "accounts": [
+    {
+      "name": "Salary account",
+      "value": 13700
+    },
+    {
+      "name": "Savings account",
+      "value": 15000
+    }
+  ],
+  "tx": [
+    {
+      "date": "2026-06-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-06-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-06-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 3000,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-06-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 7424,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-06-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 6032,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-06-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 4640,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-06-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 3248,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-06-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 1856,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 19000,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-07-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 9472,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 7696,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 5920,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 4144,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-07-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 2368,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 8000,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-08-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 6560,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 5330,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 4100,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 2870,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 1640,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 29500,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-09-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 11968,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 9724,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 7480,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 5236,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-09-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 2992,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 15500,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-10-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 8960,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 7280,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 5600,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 3920,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-10-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 2240,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 23000,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-11-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 10880,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 8840,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 6800,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 4760,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 2720,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Monthly salary",
+      "cat": "Salary",
+      "amount": 55000,
+      "type": "Income",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Apartment rent",
+      "cat": "Rent",
+      "amount": 14000,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Freelance design",
+      "cat": "Freelance",
+      "amount": 30000,
+      "type": "Income",
+      "acc": 1,
+      "to": 0
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Grocery shop",
+      "cat": "Food",
+      "amount": 7184,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Myntra",
+      "cat": "Shopping",
+      "amount": 5837,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Metro pass",
+      "cat": "Travel",
+      "amount": 4490,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-13",
+      "name": "Electricity bill",
+      "cat": "Utilities",
+      "amount": 3143,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Bookshop",
+      "cat": "Other",
+      "amount": 1796,
+      "type": "Expense",
+      "acc": 0,
+      "to": 1
+    }
+  ],
+  "goals": [
+    {
+      "name": "New laptop",
+      "target": 90000,
+      "saved": 54000,
+      "pay": 6000,
+      "due": "2027-06"
+    },
+    {
+      "name": "Japan trip",
+      "target": 180000,
+      "saved": 72000,
+      "pay": 8000,
+      "due": "2028-02"
+    }
+  ],
+  "reserve": 65000,
+  "emi": 6000,
+  "debt": 72000,
+  "assets": 48000,
+  "allow": false,
+  "limit": 20,
+  "history": [],
+  "demo": true
+}

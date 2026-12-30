@@ -1,0 +1,440 @@
+Date,Description,Category,Type,Amount
+2025-01-01,Monthly salary,Salary,Income,60000
+2025-01-02,Kochi apartment rent,Rent,Expense,16000
+2025-01-03,Lulu Hypermarket,Groceries,Expense,4020
+2025-01-04,KSEB electricity bill,Utilities,Expense,2160
+2025-01-05,Broadband subscription,Utilities,Expense,899
+2025-01-07,Kochi Metro recharge,Travel,Expense,1220
+2025-01-08,UPI Swiggy,Food,Expense,780
+2025-01-10,Fuel station,Travel,Expense,1780
+2025-01-11,Apollo Pharmacy,Health,Expense,420
+2025-01-13,Vegetable market,Groceries,Expense,1070
+2025-01-15,Amazon purchase,Shopping,Expense,1880
+2025-01-17,Restaurant dinner,Food,Expense,940
+2025-01-19,Music subscription,Entertainment,Expense,149
+2025-01-20,BigBasket,Groceries,Expense,1470
+2025-01-22,Uber ride,Travel,Expense,740
+2025-01-24,BookMyShow,Entertainment,Expense,650
+2025-01-26,Weekend meals,Food,Expense,1270
+2025-01-27,Household supplies,Shopping,Expense,920
+2025-02-01,Monthly salary,Salary,Income,60000
+2025-02-02,Kochi apartment rent,Rent,Expense,16000
+2025-02-03,Lulu Hypermarket,Groceries,Expense,3510
+2025-02-04,KSEB electricity bill,Utilities,Expense,2060
+2025-02-05,Broadband subscription,Utilities,Expense,899
+2025-02-07,Kochi Metro recharge,Travel,Expense,1560
+2025-02-08,UPI Swiggy,Food,Expense,410
+2025-02-10,Fuel station,Travel,Expense,1950
+2025-02-11,Apollo Pharmacy,Health,Expense,830
+2025-02-13,Vegetable market,Groceries,Expense,1450
+2025-02-15,Amazon purchase,Shopping,Expense,1680
+2025-02-17,Restaurant dinner,Food,Expense,1490
+2025-02-19,Music subscription,Entertainment,Expense,149
+2025-02-20,BigBasket,Groceries,Expense,2300
+2025-02-22,Uber ride,Travel,Expense,790
+2025-02-24,BookMyShow,Entertainment,Expense,400
+2025-02-26,Weekend meals,Food,Expense,1940
+2025-02-27,Household supplies,Shopping,Expense,600
+2025-03-01,Monthly salary,Salary,Income,60000
+2025-03-02,Kochi apartment rent,Rent,Expense,16000
+2025-03-03,Lulu Hypermarket,Groceries,Expense,4540
+2025-03-04,KSEB electricity bill,Utilities,Expense,1900
+2025-03-05,Broadband subscription,Utilities,Expense,899
+2025-03-07,Kochi Metro recharge,Travel,Expense,1120
+2025-03-08,UPI Swiggy,Food,Expense,590
+2025-03-10,Fuel station,Travel,Expense,2850
+2025-03-11,Apollo Pharmacy,Health,Expense,290
+2025-03-12,Performance bonus,Bonus,Income,12000
+2025-03-13,Vegetable market,Groceries,Expense,1700
+2025-03-15,Amazon purchase,Shopping,Expense,2680
+2025-03-17,Restaurant dinner,Food,Expense,900
+2025-03-19,Music subscription,Entertainment,Expense,149
+2025-03-20,BigBasket,Groceries,Expense,1680
+2025-03-22,Uber ride,Travel,Expense,510
+2025-03-24,BookMyShow,Entertainment,Expense,700
+2025-03-26,Weekend meals,Food,Expense,2300
+2025-03-27,Household supplies,Shopping,Expense,660
+2025-04-01,Monthly salary,Salary,Income,60000
+2025-04-02,Kochi apartment rent,Rent,Expense,16000
+2025-04-03,Lulu Hypermarket,Groceries,Expense,3810
+2025-04-04,KSEB electricity bill,Utilities,Expense,990
+2025-04-05,Broadband subscription,Utilities,Expense,899
+2025-04-07,Kochi Metro recharge,Travel,Expense,1080
+2025-04-08,UPI Swiggy,Food,Expense,790
+2025-04-10,Fuel station,Travel,Expense,2190
+2025-04-11,Apollo Pharmacy,Health,Expense,700
+2025-04-13,Vegetable market,Groceries,Expense,1700
+2025-04-15,Amazon purchase,Shopping,Expense,2000
+2025-04-17,Restaurant dinner,Food,Expense,1380
+2025-04-19,Music subscription,Entertainment,Expense,149
+2025-04-20,BigBasket,Groceries,Expense,2090
+2025-04-22,Uber ride,Travel,Expense,830
+2025-04-24,BookMyShow,Entertainment,Expense,510
+2025-04-26,Weekend meals,Food,Expense,1400
+2025-04-27,Household supplies,Shopping,Expense,860
+2025-05-01,Monthly salary,Salary,Income,60000
+2025-05-02,Kochi apartment rent,Rent,Expense,16000
+2025-05-03,Lulu Hypermarket,Groceries,Expense,5350
+2025-05-04,KSEB electricity bill,Utilities,Expense,1000
+2025-05-05,Broadband subscription,Utilities,Expense,899
+2025-05-07,Kochi Metro recharge,Travel,Expense,1050
+2025-05-08,UPI Swiggy,Food,Expense,250
+2025-05-10,Fuel station,Travel,Expense,3100
+2025-05-11,Apollo Pharmacy,Health,Expense,290
+2025-05-13,Vegetable market,Groceries,Expense,880
+2025-05-15,Amazon purchase,Shopping,Expense,2340
+2025-05-17,Restaurant dinner,Food,Expense,690
+2025-05-19,Music subscription,Entertainment,Expense,149
+2025-05-20,BigBasket,Groceries,Expense,1990
+2025-05-22,Uber ride,Travel,Expense,390
+2025-05-24,BookMyShow,Entertainment,Expense,370
+2025-05-26,Weekend meals,Food,Expense,2180
+2025-05-27,Household supplies,Shopping,Expense,1310
+2025-06-01,Monthly salary,Salary,Income,60000
+2025-06-02,Kochi apartment rent,Rent,Expense,16000
+2025-06-03,Lulu Hypermarket,Groceries,Expense,3810
+2025-06-04,KSEB electricity bill,Utilities,Expense,1040
+2025-06-05,Broadband subscription,Utilities,Expense,899
+2025-06-07,Kochi Metro recharge,Travel,Expense,1500
+2025-06-08,UPI Swiggy,Food,Expense,300
+2025-06-10,Fuel station,Travel,Expense,1550
+2025-06-11,Apollo Pharmacy,Health,Expense,680
+2025-06-13,Vegetable market,Groceries,Expense,1110
+2025-06-15,Amazon purchase,Shopping,Expense,1750
+2025-06-17,Restaurant dinner,Food,Expense,1310
+2025-06-19,Music subscription,Entertainment,Expense,149
+2025-06-20,BigBasket,Groceries,Expense,2170
+2025-06-22,Uber ride,Travel,Expense,490
+2025-06-24,BookMyShow,Entertainment,Expense,290
+2025-06-26,Weekend meals,Food,Expense,2020
+2025-06-27,Household supplies,Shopping,Expense,1120
+2025-07-01,Monthly salary,Salary,Income,65000
+2025-07-02,Kochi apartment rent,Rent,Expense,16000
+2025-07-03,Lulu Hypermarket,Groceries,Expense,5230
+2025-07-04,KSEB electricity bill,Utilities,Expense,1000
+2025-07-05,Broadband subscription,Utilities,Expense,899
+2025-07-07,Kochi Metro recharge,Travel,Expense,1430
+2025-07-08,UPI Swiggy,Food,Expense,390
+2025-07-10,Fuel station,Travel,Expense,2370
+2025-07-11,Apollo Pharmacy,Health,Expense,940
+2025-07-13,Vegetable market,Groceries,Expense,1100
+2025-07-15,Amazon purchase,Shopping,Expense,2490
+2025-07-17,Restaurant dinner,Food,Expense,1700
+2025-07-19,Music subscription,Entertainment,Expense,149
+2025-07-20,BigBasket,Groceries,Expense,1400
+2025-07-22,Uber ride,Travel,Expense,420
+2025-07-24,BookMyShow,Entertainment,Expense,660
+2025-07-26,Weekend meals,Food,Expense,1530
+2025-07-27,Household supplies,Shopping,Expense,870
+2025-08-01,Monthly salary,Salary,Income,65000
+2025-08-02,Kochi apartment rent,Rent,Expense,16000
+2025-08-03,Lulu Hypermarket,Groceries,Expense,4060
+2025-08-04,KSEB electricity bill,Utilities,Expense,1410
+2025-08-05,Broadband subscription,Utilities,Expense,899
+2025-08-07,Kochi Metro recharge,Travel,Expense,1490
+2025-08-08,UPI Swiggy,Food,Expense,860
+2025-08-10,Fuel station,Travel,Expense,1410
+2025-08-11,Apollo Pharmacy,Health,Expense,770
+2025-08-13,Vegetable market,Groceries,Expense,1080
+2025-08-15,Amazon purchase,Shopping,Expense,1500
+2025-08-17,Restaurant dinner,Food,Expense,1270
+2025-08-19,Music subscription,Entertainment,Expense,149
+2025-08-20,BigBasket,Groceries,Expense,1920
+2025-08-22,Uber ride,Travel,Expense,520
+2025-08-24,BookMyShow,Entertainment,Expense,400
+2025-08-25,Onam shopping,Shopping,Expense,7200
+2025-08-26,Weekend meals,Food,Expense,1960
+2025-08-27,Household supplies,Shopping,Expense,1630
+2025-09-01,Monthly salary,Salary,Income,65000
+2025-09-02,Kochi apartment rent,Rent,Expense,16000
+2025-09-03,Lulu Hypermarket,Groceries,Expense,3390
+2025-09-04,KSEB electricity bill,Utilities,Expense,1950
+2025-09-05,Broadband subscription,Utilities,Expense,899
+2025-09-07,Kochi Metro recharge,Travel,Expense,1190
+2025-09-08,UPI Swiggy,Food,Expense,390
+2025-09-10,Fuel station,Travel,Expense,2140
+2025-09-11,Apollo Pharmacy,Health,Expense,830
+2025-09-12,Performance bonus,Bonus,Income,12000
+2025-09-13,Vegetable market,Groceries,Expense,1230
+2025-09-15,Amazon purchase,Shopping,Expense,1880
+2025-09-17,Restaurant dinner,Food,Expense,940
+2025-09-19,Music subscription,Entertainment,Expense,149
+2025-09-20,BigBasket,Groceries,Expense,2300
+2025-09-22,Uber ride,Travel,Expense,830
+2025-09-24,BookMyShow,Entertainment,Expense,800
+2025-09-26,Weekend meals,Food,Expense,1930
+2025-09-27,Household supplies,Shopping,Expense,1560
+2025-10-01,Monthly salary,Salary,Income,65000
+2025-10-02,Kochi apartment rent,Rent,Expense,16000
+2025-10-03,Lulu Hypermarket,Groceries,Expense,2640
+2025-10-04,KSEB electricity bill,Utilities,Expense,1850
+2025-10-05,Broadband subscription,Utilities,Expense,899
+2025-10-07,Kochi Metro recharge,Travel,Expense,1320
+2025-10-08,UPI Swiggy,Food,Expense,710
+2025-10-10,Fuel station,Travel,Expense,1700
+2025-10-11,Apollo Pharmacy,Health,Expense,620
+2025-10-13,Vegetable market,Groceries,Expense,1590
+2025-10-15,Amazon purchase,Shopping,Expense,1860
+2025-10-17,Restaurant dinner,Food,Expense,1000
+2025-10-19,Music subscription,Entertainment,Expense,149
+2025-10-20,BigBasket,Groceries,Expense,2590
+2025-10-22,Uber ride,Travel,Expense,540
+2025-10-24,BookMyShow,Entertainment,Expense,390
+2025-10-26,Weekend meals,Food,Expense,980
+2025-10-27,Household supplies,Shopping,Expense,820
+2025-11-01,Monthly salary,Salary,Income,65000
+2025-11-02,Kochi apartment rent,Rent,Expense,16000
+2025-11-03,Lulu Hypermarket,Groceries,Expense,4090
+2025-11-04,KSEB electricity bill,Utilities,Expense,980
+2025-11-05,Broadband subscription,Utilities,Expense,899
+2025-11-07,Kochi Metro recharge,Travel,Expense,1300
+2025-11-08,UPI Swiggy,Food,Expense,550
+2025-11-10,Fuel station,Travel,Expense,2660
+2025-11-11,Apollo Pharmacy,Health,Expense,810
+2025-11-13,Vegetable market,Groceries,Expense,1230
+2025-11-15,Amazon purchase,Shopping,Expense,1690
+2025-11-17,Restaurant dinner,Food,Expense,1620
+2025-11-19,Music subscription,Entertainment,Expense,149
+2025-11-20,BigBasket,Groceries,Expense,1880
+2025-11-22,Uber ride,Travel,Expense,710
+2025-11-24,BookMyShow,Entertainment,Expense,920
+2025-11-26,Weekend meals,Food,Expense,2240
+2025-11-27,Household supplies,Shopping,Expense,970
+2025-12-01,Monthly salary,Salary,Income,65000
+2025-12-02,Kochi apartment rent,Rent,Expense,16000
+2025-12-03,Lulu Hypermarket,Groceries,Expense,3050
+2025-12-04,KSEB electricity bill,Utilities,Expense,1820
+2025-12-05,Broadband subscription,Utilities,Expense,899
+2025-12-07,Kochi Metro recharge,Travel,Expense,1190
+2025-12-08,UPI Swiggy,Food,Expense,680
+2025-12-10,Fuel station,Travel,Expense,2570
+2025-12-11,Apollo Pharmacy,Health,Expense,790
+2025-12-13,Vegetable market,Groceries,Expense,1570
+2025-12-15,Amazon purchase,Shopping,Expense,2700
+2025-12-17,Restaurant dinner,Food,Expense,1180
+2025-12-19,Music subscription,Entertainment,Expense,149
+2025-12-20,BigBasket,Groceries,Expense,1430
+2025-12-22,Uber ride,Travel,Expense,350
+2025-12-24,BookMyShow,Entertainment,Expense,370
+2025-12-26,Weekend meals,Food,Expense,1990
+2025-12-27,Household supplies,Shopping,Expense,920
+2026-01-01,Monthly salary,Salary,Income,72000
+2026-01-02,Kochi apartment rent,Rent,Expense,17500
+2026-01-03,Lulu Hypermarket,Groceries,Expense,4980
+2026-01-04,KSEB electricity bill,Utilities,Expense,1070
+2026-01-05,Broadband subscription,Utilities,Expense,899
+2026-01-07,Kochi Metro recharge,Travel,Expense,1550
+2026-01-08,UPI Swiggy,Food,Expense,700
+2026-01-10,Fuel station,Travel,Expense,2750
+2026-01-11,Apollo Pharmacy,Health,Expense,940
+2026-01-13,Vegetable market,Groceries,Expense,1880
+2026-01-15,Amazon purchase,Shopping,Expense,2450
+2026-01-17,Restaurant dinner,Food,Expense,1600
+2026-01-19,Music subscription,Entertainment,Expense,149
+2026-01-20,BigBasket,Groceries,Expense,2410
+2026-01-22,Uber ride,Travel,Expense,840
+2026-01-24,BookMyShow,Entertainment,Expense,530
+2026-01-26,Weekend meals,Food,Expense,2220
+2026-01-27,Household supplies,Shopping,Expense,1720
+2026-02-01,Monthly salary,Salary,Income,72000
+2026-02-02,Kochi apartment rent,Rent,Expense,17500
+2026-02-03,Lulu Hypermarket,Groceries,Expense,4130
+2026-02-04,KSEB electricity bill,Utilities,Expense,1390
+2026-02-05,Broadband subscription,Utilities,Expense,899
+2026-02-07,Kochi Metro recharge,Travel,Expense,1160
+2026-02-08,UPI Swiggy,Food,Expense,420
+2026-02-10,Fuel station,Travel,Expense,1600
+2026-02-11,Apollo Pharmacy,Health,Expense,970
+2026-02-13,Vegetable market,Groceries,Expense,1330
+2026-02-15,Amazon purchase,Shopping,Expense,1170
+2026-02-17,Restaurant dinner,Food,Expense,1680
+2026-02-19,Music subscription,Entertainment,Expense,149
+2026-02-20,BigBasket,Groceries,Expense,2560
+2026-02-22,Uber ride,Travel,Expense,440
+2026-02-24,BookMyShow,Entertainment,Expense,530
+2026-02-26,Weekend meals,Food,Expense,930
+2026-02-27,Household supplies,Shopping,Expense,1440
+2026-03-01,Monthly salary,Salary,Income,72000
+2026-03-02,Kochi apartment rent,Rent,Expense,17500
+2026-03-03,Lulu Hypermarket,Groceries,Expense,2940
+2026-03-04,KSEB electricity bill,Utilities,Expense,2230
+2026-03-05,Broadband subscription,Utilities,Expense,899
+2026-03-07,Kochi Metro recharge,Travel,Expense,870
+2026-03-08,UPI Swiggy,Food,Expense,430
+2026-03-10,Fuel station,Travel,Expense,3010
+2026-03-11,Apollo Pharmacy,Health,Expense,230
+2026-03-12,Performance bonus,Bonus,Income,12000
+2026-03-13,Vegetable market,Groceries,Expense,1830
+2026-03-15,Amazon purchase,Shopping,Expense,1030
+2026-03-17,Restaurant dinner,Food,Expense,1620
+2026-03-19,Music subscription,Entertainment,Expense,149
+2026-03-20,BigBasket,Groceries,Expense,1970
+2026-03-22,Uber ride,Travel,Expense,660
+2026-03-24,BookMyShow,Entertainment,Expense,660
+2026-03-26,Weekend meals,Food,Expense,2300
+2026-03-27,Household supplies,Shopping,Expense,600
+2026-04-01,Monthly salary,Salary,Income,72000
+2026-04-02,Kochi apartment rent,Rent,Expense,17500
+2026-04-03,Lulu Hypermarket,Groceries,Expense,2810
+2026-04-04,KSEB electricity bill,Utilities,Expense,1290
+2026-04-05,Broadband subscription,Utilities,Expense,899
+2026-04-07,Kochi Metro recharge,Travel,Expense,1150
+2026-04-08,UPI Swiggy,Food,Expense,860
+2026-04-10,Fuel station,Travel,Expense,1830
+2026-04-11,Apollo Pharmacy,Health,Expense,910
+2026-04-13,Vegetable market,Groceries,Expense,1600
+2026-04-15,Amazon purchase,Shopping,Expense,1320
+2026-04-17,Restaurant dinner,Food,Expense,780
+2026-04-19,Music subscription,Entertainment,Expense,149
+2026-04-20,BigBasket,Groceries,Expense,2270
+2026-04-22,Uber ride,Travel,Expense,580
+2026-04-23,Laptop repair,Other,Expense,12500
+2026-04-24,BookMyShow,Entertainment,Expense,470
+2026-04-26,Weekend meals,Food,Expense,960
+2026-04-27,Household supplies,Shopping,Expense,1390
+2026-05-01,Monthly salary,Salary,Income,72000
+2026-05-02,Kochi apartment rent,Rent,Expense,17500
+2026-05-03,Lulu Hypermarket,Groceries,Expense,3030
+2026-05-04,KSEB electricity bill,Utilities,Expense,1440
+2026-05-05,Broadband subscription,Utilities,Expense,899
+2026-05-07,Kochi Metro recharge,Travel,Expense,1060
+2026-05-08,UPI Swiggy,Food,Expense,400
+2026-05-10,Fuel station,Travel,Expense,2850
+2026-05-11,Apollo Pharmacy,Health,Expense,690
+2026-05-13,Vegetable market,Groceries,Expense,1470
+2026-05-15,Amazon purchase,Shopping,Expense,2500
+2026-05-17,Restaurant dinner,Food,Expense,1260
+2026-05-19,Music subscription,Entertainment,Expense,149
+2026-05-20,BigBasket,Groceries,Expense,1390
+2026-05-22,Uber ride,Travel,Expense,730
+2026-05-24,BookMyShow,Entertainment,Expense,830
+2026-05-26,Weekend meals,Food,Expense,1180
+2026-05-27,Household supplies,Shopping,Expense,810
+2026-06-01,Monthly salary,Salary,Income,72000
+2026-06-02,Kochi apartment rent,Rent,Expense,17500
+2026-06-03,Lulu Hypermarket,Groceries,Expense,4770
+2026-06-04,KSEB electricity bill,Utilities,Expense,1230
+2026-06-05,Broadband subscription,Utilities,Expense,899
+2026-06-07,Kochi Metro recharge,Travel,Expense,1030
+2026-06-08,UPI Swiggy,Food,Expense,790
+2026-06-10,Fuel station,Travel,Expense,2090
+2026-06-11,Apollo Pharmacy,Health,Expense,930
+2026-06-13,Vegetable market,Groceries,Expense,1700
+2026-06-15,Amazon purchase,Shopping,Expense,2460
+2026-06-17,Restaurant dinner,Food,Expense,1170
+2026-06-19,Music subscription,Entertainment,Expense,149
+2026-06-20,BigBasket,Groceries,Expense,2580
+2026-06-22,Uber ride,Travel,Expense,290
+2026-06-24,BookMyShow,Entertainment,Expense,710
+2026-06-26,Weekend meals,Food,Expense,1160
+2026-06-27,Household supplies,Shopping,Expense,1510
+2026-07-01,Monthly salary,Salary,Income,78000
+2026-07-02,Kochi apartment rent,Rent,Expense,17500
+2026-07-03,Lulu Hypermarket,Groceries,Expense,2680
+2026-07-04,KSEB electricity bill,Utilities,Expense,1290
+2026-07-05,Broadband subscription,Utilities,Expense,899
+2026-07-07,Kochi Metro recharge,Travel,Expense,1130
+2026-07-08,UPI Swiggy,Food,Expense,480
+2026-07-10,Fuel station,Travel,Expense,2130
+2026-07-11,Apollo Pharmacy,Health,Expense,980
+2026-07-13,Vegetable market,Groceries,Expense,1230
+2026-07-15,Amazon purchase,Shopping,Expense,1000
+2026-07-17,Restaurant dinner,Food,Expense,1350
+2026-07-19,Music subscription,Entertainment,Expense,149
+2026-07-20,BigBasket,Groceries,Expense,1740
+2026-07-22,Uber ride,Travel,Expense,280
+2026-07-24,BookMyShow,Entertainment,Expense,940
+2026-07-26,Weekend meals,Food,Expense,1330
+2026-07-27,Household supplies,Shopping,Expense,810
+2026-08-01,Monthly salary,Salary,Income,78000
+2026-08-02,Kochi apartment rent,Rent,Expense,17500
+2026-08-03,Lulu Hypermarket,Groceries,Expense,4940
+2026-08-04,KSEB electricity bill,Utilities,Expense,1670
+2026-08-05,Broadband subscription,Utilities,Expense,899
+2026-08-07,Kochi Metro recharge,Travel,Expense,920
+2026-08-08,UPI Swiggy,Food,Expense,260
+2026-08-10,Fuel station,Travel,Expense,2200
+2026-08-11,Apollo Pharmacy,Health,Expense,1000
+2026-08-13,Vegetable market,Groceries,Expense,1520
+2026-08-15,Amazon purchase,Shopping,Expense,830
+2026-08-17,Restaurant dinner,Food,Expense,520
+2026-08-19,Music subscription,Entertainment,Expense,149
+2026-08-20,BigBasket,Groceries,Expense,1690
+2026-08-22,Uber ride,Travel,Expense,640
+2026-08-24,BookMyShow,Entertainment,Expense,490
+2026-08-25,Onam shopping,Shopping,Expense,7200
+2026-08-26,Weekend meals,Food,Expense,2320
+2026-08-27,Household supplies,Shopping,Expense,810
+2026-09-01,Monthly salary,Salary,Income,78000
+2026-09-02,Kochi apartment rent,Rent,Expense,17500
+2026-09-03,Lulu Hypermarket,Groceries,Expense,2840
+2026-09-04,KSEB electricity bill,Utilities,Expense,1990
+2026-09-05,Broadband subscription,Utilities,Expense,899
+2026-09-07,Kochi Metro recharge,Travel,Expense,1450
+2026-09-08,UPI Swiggy,Food,Expense,610
+2026-09-10,Fuel station,Travel,Expense,2120
+2026-09-11,Apollo Pharmacy,Health,Expense,1030
+2026-09-12,Performance bonus,Bonus,Income,12000
+2026-09-13,Vegetable market,Groceries,Expense,1680
+2026-09-15,Amazon purchase,Shopping,Expense,2050
+2026-09-17,Restaurant dinner,Food,Expense,500
+2026-09-19,Music subscription,Entertainment,Expense,149
+2026-09-20,BigBasket,Groceries,Expense,2010
+2026-09-22,Uber ride,Travel,Expense,540
+2026-09-24,BookMyShow,Entertainment,Expense,510
+2026-09-26,Weekend meals,Food,Expense,1000
+2026-09-27,Household supplies,Shopping,Expense,720
+2026-10-01,Monthly salary,Salary,Income,78000
+2026-10-02,Kochi apartment rent,Rent,Expense,17500
+2026-10-03,Lulu Hypermarket,Groceries,Expense,3710
+2026-10-04,KSEB electricity bill,Utilities,Expense,1470
+2026-10-05,Broadband subscription,Utilities,Expense,899
+2026-10-07,Kochi Metro recharge,Travel,Expense,1020
+2026-10-08,UPI Swiggy,Food,Expense,780
+2026-10-10,Fuel station,Travel,Expense,1870
+2026-10-11,Apollo Pharmacy,Health,Expense,700
+2026-10-13,Vegetable market,Groceries,Expense,1590
+2026-10-15,Amazon purchase,Shopping,Expense,1640
+2026-10-17,Restaurant dinner,Food,Expense,1090
+2026-10-19,Music subscription,Entertainment,Expense,149
+2026-10-20,BigBasket,Groceries,Expense,2280
+2026-10-22,Uber ride,Travel,Expense,250
+2026-10-24,BookMyShow,Entertainment,Expense,680
+2026-10-26,Weekend meals,Food,Expense,1250
+2026-10-27,Household supplies,Shopping,Expense,850
+2026-11-01,Monthly salary,Salary,Income,78000
+2026-11-02,Kochi apartment rent,Rent,Expense,17500
+2026-11-03,Lulu Hypermarket,Groceries,Expense,5050
+2026-11-04,KSEB electricity bill,Utilities,Expense,1280
+2026-11-05,Broadband subscription,Utilities,Expense,899
+2026-11-07,Kochi Metro recharge,Travel,Expense,1450
+2026-11-08,UPI Swiggy,Food,Expense,740
+2026-11-10,Fuel station,Travel,Expense,1440
+2026-11-11,Apollo Pharmacy,Health,Expense,810
+2026-11-13,Vegetable market,Groceries,Expense,1360
+2026-11-15,Amazon purchase,Shopping,Expense,2460
+2026-11-17,Restaurant dinner,Food,Expense,1350
+2026-11-19,Music subscription,Entertainment,Expense,149
+2026-11-20,BigBasket,Groceries,Expense,1330
+2026-11-22,Uber ride,Travel,Expense,820
+2026-11-24,BookMyShow,Entertainment,Expense,820
+2026-11-26,Weekend meals,Food,Expense,1100
+2026-11-27,Household supplies,Shopping,Expense,1320
+2026-12-01,Monthly salary,Salary,Income,78000
+2026-12-02,Kochi apartment rent,Rent,Expense,17500
+2026-12-03,Lulu Hypermarket,Groceries,Expense,3980
+2026-12-04,KSEB electricity bill,Utilities,Expense,1120
+2026-12-05,Broadband subscription,Utilities,Expense,899
+2026-12-07,Kochi Metro recharge,Travel,Expense,1470
+2026-12-08,UPI Swiggy,Food,Expense,290
+2026-12-10,Fuel station,Travel,Expense,1780
+2026-12-11,Apollo Pharmacy,Health,Expense,1050
+2026-12-13,Vegetable market,Groceries,Expense,900
+2026-12-15,Amazon purchase,Shopping,Expense,2060
+2026-12-17,Restaurant dinner,Food,Expense,760
+2026-12-19,Music subscription,Entertainment,Expense,149
+2026-12-20,BigBasket,Groceries,Expense,2280
+2026-12-22,Uber ride,Travel,Expense,240
+2026-12-24,BookMyShow,Entertainment,Expense,780
+2026-12-26,Weekend meals,Food,Expense,2230
+2026-12-27,Household supplies,Shopping,Expense,780
